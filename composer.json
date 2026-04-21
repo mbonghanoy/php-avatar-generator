@@ -1,0 +1,36 @@
+{
+    "name": "mbonghanoy/avatar",
+    "description": "Generate simple SVG avatars from names or labels.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "avatar",
+        "svg",
+        "initials",
+        "composer",
+        "php"
+    ],
+    "autoload": {
+        "psr-4": {
+            "Markb\\Avatar\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Markb\\Avatar\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Mark Bonghanoy",
+            "email": "bonghanoymark@gmail.com"
+        }
+    ],
+    "require": {
+        "ext-mbstring": "*"
+    },
+    "minimum-stability": "stable",
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
